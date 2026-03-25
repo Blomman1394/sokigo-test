@@ -1,0 +1,37 @@
+{
+  "general": {
+    "cancel": "Avbryt",
+    "save": "Spara",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "loading": "Laddar...",
+    "noData": "Ingen data"
+  },
+  "errors": {
+    "operationFailed": "Åtgärden misslyckades"
+  },
+  "notes": {
+    "title": "Underhållsanteckningar",
+    "maintenanceNote": "Underhållsanteckning",
+    "addNote": "Lägg till anteckning",
+    "columnTitle": "Titel",
+    "columnStatus": "Status",
+    "columnCreated": "Skapad",
+    "columnActions": "Åtgärder",
+    "filterAll": "Alla",
+    "filterOpen": "Öppna",
+    "filterResolved": "Lösta",
+    "formTitle": "Titel",
+    "formDescription": "Beskrivning",
+    "formStatus": "Status",
+    "titleRequired": "Titel krävs"
+  },
+  "statusFilter": {
+    "all": "Alla",
+    "open": "Öppna",
+    "resolved": "Lösta",
+    "search": "Sök",
+    "searchPlaceholder": "Sök anteckningar...",
+    "status": "Status"
+  }
+}

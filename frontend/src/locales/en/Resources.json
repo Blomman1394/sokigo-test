@@ -1,0 +1,37 @@
+{
+  "general": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "noData": "No data"
+  },
+  "errors": {
+    "operationFailed": "Operation failed"
+  },
+  "notes": {
+    "title": "Maintenance Notes",
+    "maintenanceNote": "Maintenance Note",
+    "addNote": "Add note",
+    "columnTitle": "Title",
+    "columnStatus": "Status",
+    "columnCreated": "Created",
+    "columnActions": "Actions",
+    "filterAll": "All",
+    "filterOpen": "Open",
+    "filterResolved": "Resolved",
+    "formTitle": "Title",
+    "formDescription": "Description",
+    "formStatus": "Status",
+    "titleRequired": "Title is required"
+  },
+  "statusFilter": {
+    "all": "All",
+    "open": "Open",
+    "resolved": "Resolved",
+    "search": "Search",
+    "searchPlaceholder": "Search notes...",
+    "status": "Status"
+  }
+}
